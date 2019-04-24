@@ -1,0 +1,1 @@
+Starting with different maze entertains plays in a better way. Therefore, blocks in the maze will be randomly placed at the beginning of each game. The player will be placed at the bottom left block as the start point.
