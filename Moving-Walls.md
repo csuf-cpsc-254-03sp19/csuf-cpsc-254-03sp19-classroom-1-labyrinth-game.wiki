@@ -1,2 +1,2 @@
-### Simple explanation
+# Simple explanation
 You are allowed to move one row of tiles in each round. For this, just push any button on the HUD, where you want to shift. Notice: Sometimes it can happen, that you can't move. Just try to move and you will get assigned an additional move.
