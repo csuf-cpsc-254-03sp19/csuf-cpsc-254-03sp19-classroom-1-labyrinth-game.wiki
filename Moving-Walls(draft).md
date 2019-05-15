@@ -1,2 +1,0 @@
-# Solution
-To move the wall as the game is designed to do, buttons will be placed at the end of each movable wall. Every time a button is pressed, the block at the other end of the wall will be pulled out and replaced by the block next to it. Then successively replace every next block. 
