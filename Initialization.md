@@ -1,1 +1,2 @@
+# The random seed
 Starting with different maze entertains plays in a better way. Therefore, blocks in the maze will be randomly placed at the beginning of each game. For this, a random seed is set at the beginning of the game. The player will be placed at the bottom left block as the start point. The AI will be placed in the opposite corner. Sometimes, the grid is made to win easily, sometimes not - this is just luck in the game.
