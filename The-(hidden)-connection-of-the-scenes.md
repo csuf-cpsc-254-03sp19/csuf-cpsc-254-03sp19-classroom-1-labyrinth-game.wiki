@@ -1,4 +1,4 @@
 # General
 The code itself looks like python code, but you may notice, how the signal is handled in the game. For this, you have to emit the signal and etablish a connection! For this, run the game and click on the scene or node you want to see the connections. Then switch from the inspector to the node tab on the program. Here you can see every signal, which can be emitted. (e.g. when you press a button, a signal will be emitted). Here you can define, that e.g. the `function _button_pressed()` should be executed, when somebody press the button (and therefore emits the appropriative signal).
-## Your own singals
+## Your own signals
 Also, you can emit signals on your own. Just define a global signal in your script and emit it with the function `emit_signal(<signal>)`. After this, your self created signal should appear in the node section and you can run a function of a different scene trough this.
